@@ -5,6 +5,7 @@ library(dplyr)
 
 # UI ----
 ui <- page_sidebar(
+  theme = bs_theme(preset = "yeti"),
   title = tags$strong("Données de manchots"),
   sidebar = sidebar(
     "Choisir l'espèce et l'année",
