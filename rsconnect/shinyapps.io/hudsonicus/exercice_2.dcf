@@ -1,0 +1,12 @@
+name: exercice_2
+title: exercice_2
+username: hudsonicus
+account: hudsonicus
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17318842
+bundleId: 11964016
+url: https://hudsonicus.shinyapps.io/exercice_2/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
